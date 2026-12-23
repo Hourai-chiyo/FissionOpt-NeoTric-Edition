@@ -15,3 +15,4 @@ add_library(FissionOpt STATIC
 )
 
 target_link_libraries(FissionOpt PUBLIC xtensor)
+add_executable(Reactor ReactorSuze.cpp)
