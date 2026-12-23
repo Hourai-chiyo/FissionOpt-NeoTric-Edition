@@ -1,1 +1,1 @@
-To build, clone [xtl](https://github.com/xtensor-stack/xtl) and [xtensor](https://github.com/xtensor-stack/xtensor) to the parent directory of this repo and run CMake.
+Requires a C++20 compiler and xtensor 0.27+ (with xtl) installed system-wide. Run CMake to build.
